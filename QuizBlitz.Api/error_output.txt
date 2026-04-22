@@ -1,0 +1,8 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+
+  0      0   0      0   0      0      0      0                              0
+100    528   0    361 100    167  49710  22996                              0
+100    528   0    361 100    167  49189  22755                              0
+100    528   0    361 100    167  48823  22585                              0
+{"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"$":["'\\' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 0 | BytePositionInLine: 1."],"quiz":["The quiz field is required."]},"traceId":"00-6ad01a01e01ded8a52132559caed28f7-74d98f80621952e6-00"}

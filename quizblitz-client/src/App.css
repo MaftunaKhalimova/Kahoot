@@ -1,0 +1,378 @@
+/* src/App.css */
+
+/* --- Reset and Font --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', 'SF Pro Text', -apple-system, sans-serif; /* Clean, modern font */
+}
+
+/* --- Main Container with Deep Navy Background --- */
+.join-container {
+    min-height: 100vh;
+    background-color: #1a223e; /* Deep navy from image */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+/* --- Background Shapes (Subtle overlays from image) --- */
+.bg-shape {
+    position: absolute;
+    opacity: 0.3;
+    filter: blur(50px);
+}
+
+.shape-1 {
+    width: 300px;
+    height: 300px;
+    background-color: #a04040; /* Faded red M shape area */
+    top: -50px;
+    left: -100px;
+    border-radius: 50%;
+}
+
+.shape-2 {
+    width: 250px;
+    height: 250px;
+    background-color: #5d3a7c; /* Faded purple area */
+    bottom: 50px;
+    right: -50px;
+    border-radius: 50%;
+}
+
+/* --- Header Logo --- */
+.app-header {
+    width: 100%;
+    padding: 30px 0;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #38a169; /* Bright teal-green */
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(56, 161, 105, 0.5); /* Glowing effect */
+}
+
+.logo-text {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* --- Main Content and Card --- */
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+    padding-bottom: 50px; /* Space for footer */
+}
+
+.join-card {
+    background-color: #141a30; /* Darker blue than background */
+    width: 500px;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.join-title {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.join-subtitle {
+    font-size: 16px;
+    color: #a0aec0; /* Lighter gray subtext */
+    margin-bottom: 40px;
+}
+
+/* --- PIN Input Field --- */
+.pin-input {
+    width: 100%;
+    padding: 22px;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 15px;
+    border: none;
+    background-color: white;
+    color: #1a223e;
+    letter-spacing: 3px; /* Space out the 6 digits */
+    margin-bottom: 15px;
+}
+
+.pin-input::placeholder {
+    color: #a0aec0;
+    letter-spacing: normal; /* No letter spacing for placeholder */
+}
+
+.pin-input:focus {
+    outline: 3px solid #38a169; /* Focus outline matches teal */
+}
+
+/* --- Enter Button --- */
+.enter-button {
+    width: 100%;
+    padding: 18px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 15px;
+    border: none;
+    background-color: #38a169; /* Bright teal-green */
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.enter-button:hover {
+    background-color: #2f855a; /* Darker green on hover */
+}
+
+/* --- Online Counter --- */
+.online-counter {
+    margin-top: 30px;
+    font-size: 15px;
+    color: #a0aec0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.user-icon {
+    font-size: 16px;
+}
+
+/* --- Bottom Features Bar --- */
+.features-footer {
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.feature-item {
+    background-color: #141a30; /* Darker blue panel */
+    padding: 15px 30px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 130px;
+    border: 2px solid transparent; /* Non-active border */
+    color: #a0aec0; /* Lighter gray non-active text */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    background-color: #1a223e;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    color: #cbd5e0;
+}
+
+.feature-item.active {
+    border-color: #38a169; /* Active border is teal */
+    color: white; /* Active text is white */
+    background-color: rgba(56, 161, 105, 0.1);
+    box-shadow: 0 0 20px rgba(56, 161, 105, 0.2);
+}
+
+.feature-icon {
+    font-size: 24px;
+    color: inherit; /* Icons take text color */
+}
+
+.feature-text {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.feature-info-toast {
+    background-color: rgba(20, 26, 48, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(56, 161, 105, 0.3);
+    padding: 12px 24px;
+    border-radius: 50px;
+    color: #e2e8f0;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+    margin-bottom: -10px;
+    animation: fade-in-up 0.3s ease-out;
+}
+
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- Waiting Room Animation --- */
+.pulse-logo {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 15px rgba(56, 161, 105, 0.5); }
+    50% { transform: scale(1.1); box-shadow: 0 0 30px rgba(56, 161, 105, 0.8); }
+    100% { transform: scale(1); box-shadow: 0 0 15px rgba(56, 161, 105, 0.5); }
+}
+
+@keyframes pulse-text {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.waiting-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.waiting-subtitle {
+    font-size: 18px;
+    color: #a0aec0;
+    margin-bottom: 30px;
+}
+
+/* ── Player chip (lobby player list) ── */
+.player-chip {
+    padding: 8px 18px;
+    background-color: #141a30;
+    border: 2px solid rgba(56, 161, 105, 0.4);
+    border-radius: 50px;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    animation: fade-in-up 0.3s ease-out;
+}
+
+/* ── Host game full-screen layout ── */
+.host-game-layout {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #1a223e;
+    overflow: hidden;
+}
+
+.host-topbar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    background-color: #141a30;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.06);
+    flex-shrink: 0;
+    min-height: 64px;
+}
+
+.host-answer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    padding: 12px;
+    flex: 1;
+    min-height: 0;
+}
+
+.host-answer-box {
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 20px;
+    cursor: default;
+    position: relative;
+}
+
+.host-bottombar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 24px;
+    background-color: #141a30;
+    border-top: 2px solid rgba(255, 255, 255, 0.06);
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+/* ── Leaderboard row ── */
+.leaderboard-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.leaderboard-rank {
+    font-size: 15px;
+    font-weight: 700;
+    color: #a0aec0;
+    min-width: 32px;
+}
+
+.leaderboard-name {
+    flex: 1;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.leaderboard-score {
+    color: #68d391;
+    font-weight: 700;
+    font-size: 15px;
+}
